@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+    <button id="mbtn">
+        Click me
+    </button>
+
+    <script>
+
+    // null $ undefined variable typeof cheak
+    let a =null;
+    let b ;
+    console.log(typeof a);
+    console.log(typeof b);
+
+    // Template Literal
+    let myName = "Abdul Al Hossain";
+    let myAge = 22;
+    console.log(`hello, My name is ${myName} and my age is ${myAge} years old`);
+
+    //  Object
+
+    let myInformation = {
+        name:"Ayman Sadiq",
+        age: 8,
+        District: "Kushtia.",
+    };
+        console.log(`hello, My name is ${myInformation.name} and my age is ${myInformation.age} years old I am from  ${myInformation. District}`);
+
+         
+    // mathe and random 1-20 range
+    let randomNum = Math.floor(Math.random() * 10) + 1;
+    console.log("Random number:", randomNum);
+
+        
+    // prompt ,confirm,alert browser run
+    let userName = prompt("What is your name?");
+    let showMsg = confirm("Do you want to see a welcome message?");
+if (showMsg) {
+  alert(`Welcome, ${userName}!`);
+}
+
+    // mouse event
+        let btn = document.getElementById("mbtn")
+
+        btn.onclick=function(){
+            btn.innerText="clicked";
+        };
+
+        btn.onmouseenter=function(){
+            btn.style.backgroundColor="green";
+        };
+
+        btn.onmouseleave=function(){
+        btn.style.backgroundColor="red";
+        };
+
+    </script>
+</body>
+</html>
